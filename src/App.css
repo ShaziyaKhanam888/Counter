@@ -1,0 +1,15 @@
+.counter {
+  height: 40px;
+  width: 150px;
+  margin: 10px auto;
+  line-height: 40px;
+  background-color: dodgerblue;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+.counter:hover {
+  background-color: rgb(138, 207, 231);
+}
